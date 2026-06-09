@@ -1,0 +1,60 @@
+{
+  "mode": "tree",
+  "title": "Gap de R$ 18.402 no DRE de Maio",
+  "date": "DD/MM/AAAA",
+  "root": "DRE Maio/2026 fecha com gap de R$ 18.402 vs Omie",
+  "nodes": [
+    {
+      "name": "Receita de servicos",
+      "status": "ok",
+      "detail": "Bate linha a linha com o faturamento Omie.",
+      "children": [
+        {
+          "name": "Comissao de gestao",
+          "value": "R$ 1,84M",
+          "status": "ok"
+        },
+        {
+          "name": "Taxa de limpeza",
+          "value": "R$ 0,33M",
+          "status": "ok"
+        }
+      ]
+    },
+    {
+      "name": "Repasses a proprietarios",
+      "status": "warn",
+      "detail": "Lag de 2 dias no estorno do Stays joga 7 titulos pro mes seguinte.",
+      "children": [
+        {
+          "name": "Titulos conciliados",
+          "value": "2.991",
+          "status": "ok"
+        },
+        {
+          "name": "Titulos em transito",
+          "value": "7",
+          "status": "warn"
+        }
+      ]
+    },
+    {
+      "name": "Impostos retidos",
+      "status": "gap",
+      "detail": "DARF DCTFWeb paga em 31/05 nao tem abertura gerencial lancada.",
+      "children": [
+        {
+          "name": "INSS retido",
+          "value": "R$ 12.110",
+          "status": "gap"
+        },
+        {
+          "name": "IRRF + PCC",
+          "value": "R$ 6.292",
+          "status": "gap"
+        }
+      ]
+    }
+  ],
+  "summary": "Raiz do gap: abertura de impostos retidos nao lancada. Rodar /abertura-impostos-retidos de Maio zera as 2 sub-linhas e o DRE bate."
+}

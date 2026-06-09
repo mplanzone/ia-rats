@@ -1,0 +1,18 @@
+{
+  "mode": "process",
+  "title": "ia-rats · síntese da sessão",
+  "date": "DD/MM/AAAA",
+  "solucao": "Automatizei o lançamento dos repasses do mês no Omie - de planilha manual pra subida via API.",
+  "etapas": [
+    "Li as 2 planilhas de fechamento e normalizei CPF/CNPJ e chave Pix",
+    "Apliquei as regras de filtro (pago no dia, status OK) com o Claude Code",
+    "Subi ~3 mil títulos no Omie via API, com idempotência por hash",
+    "Gerei as planilhas BTG separadas pros pagamentos de Conta Poupança"
+  ],
+  "componentes": ["planilhas de fechamento", "Claude Code", "API do Omie", "BTG"],
+  "fluxo": ["planilha", "normaliza", "Omie API", "BTG"],
+  "impacto": [
+    {"label": "Na mão", "frac": 1.0, "value": "~4h", "color": "coral"},
+    {"label": "Com IA", "frac": 0.1, "value": "~25min", "color": "green"}
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "mode": "dashboard",
+  "title": "ia-rats · síntese da sessão",
+  "date": "DD/MM/AAAA",
+  "kpis": [
+    {
+      "label": "Gap no DRE",
+      "value": 18420.5,
+      "unit": "R$",
+      "delta": -62,
+      "up_is_good": false
+    },
+    {
+      "label": "Linhas conciliadas",
+      "value": 3184,
+      "unit": "",
+      "delta": 4.2,
+      "up_is_good": true
+    },
+    {
+      "label": "Tempo de execucao",
+      "value": 7.3,
+      "unit": "min",
+      "delta": -41,
+      "up_is_good": false
+    }
+  ],
+  "bars_title": "Conciliacao por conta (Omie x Stays)",
+  "bars_max": 100,
+  "bars": [
+    {
+      "label": "Repasses prop.",
+      "value": 99.4,
+      "display": "99,4%",
+      "status": "ok"
+    },
+    {
+      "label": "Taxas de OTA",
+      "value": 91,
+      "display": "91,0%",
+      "status": "ok"
+    },
+    {
+      "label": "Taxa de limpeza",
+      "value": 73.5,
+      "display": "73,5%",
+      "status": "warn"
+    },
+    {
+      "label": "Estornos",
+      "value": 48.2,
+      "display": "48,2%",
+      "status": "alert"
+    },
+    {
+      "label": "Ads proprietario",
+      "value": 86,
+      "display": "86,0%",
+      "status": "ok"
+    }
+  ],
+  "trend": {
+    "title": "Lancamentos automaticos no Omie (14 dias)",
+    "series": [
+      12,
+      18,
+      22,
+      19,
+      27,
+      31,
+      28,
+      35,
+      41,
+      38,
+      44,
+      52,
+      49,
+      61
+    ],
+    "caption": "IA classificou 94% sem intervencao manual"
+  },
+  "status": {
+    "level": "warn",
+    "label": "Atencao",
+    "message": "2 contas abaixo de 75% de conciliacao - revisar estornos antes de fechar"
+  }
+}

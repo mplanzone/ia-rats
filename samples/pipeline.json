@@ -1,0 +1,75 @@
+{
+  "mode": "pipeline",
+  "title": "ia-rats · síntese da sessão",
+  "date": "DD/MM/AAAA",
+  "summary": "Conciliacao automatica do DRE de maio: 3 fontes de dados convergem, IA classifica os lancamentos e o gap residual cai pra revisao manual.",
+  "stages": [
+    {
+      "id": "A",
+      "label": "Extrato Omie",
+      "detail": "1.284 titulos",
+      "status": "done",
+      "branch": "in"
+    },
+    {
+      "id": "B",
+      "label": "Stays (repasses)",
+      "detail": "902 reservas",
+      "status": "done",
+      "branch": "in"
+    },
+    {
+      "id": "C",
+      "label": "Planilha BTG",
+      "detail": "311 mov.",
+      "status": "warn",
+      "branch": "in"
+    },
+    {
+      "id": "M",
+      "label": "Merge + dedup",
+      "detail": "2.497 linhas",
+      "status": "done",
+      "branch": "mid"
+    },
+    {
+      "id": "AI",
+      "label": "Classificador IA",
+      "detail": "Plano de Contas",
+      "status": "run",
+      "branch": "mid"
+    },
+    {
+      "id": "OK",
+      "label": "DRE conciliado",
+      "detail": "98,7% auto",
+      "status": "done",
+      "branch": "out"
+    },
+    {
+      "id": "GAP",
+      "label": "Gap p/ revisao",
+      "detail": "R$ 4.120",
+      "status": "warn",
+      "branch": "out"
+    }
+  ],
+  "metrics": [
+    {
+      "k": "Match automatico",
+      "v": "98,7%",
+      "s": "green"
+    },
+    {
+      "k": "Gap residual",
+      "v": "R$ 4.120",
+      "s": "amber"
+    },
+    {
+      "k": "Tempo de rodada",
+      "v": "2m18s",
+      "s": "green"
+    }
+  ],
+  "note": "Gap concentrado em 11 lancamentos do cartao BTG sem CNPJ - regra nova no Nekt resolve ~80%."
+}

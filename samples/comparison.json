@@ -1,0 +1,76 @@
+{
+  "mode": "comparison",
+  "title": "ia-rats · síntese da sessão",
+  "date": "DD/MM/AAAA",
+  "antes_titulo": "Conciliacao manual do DRE",
+  "depois_titulo": "Conciliacao assistida por IA",
+  "antes_badge": "MANUAL",
+  "depois_badge": "COM IA",
+  "antes": [
+    {
+      "icone": "✗",
+      "texto": "PROCV linha a linha em 3 planilhas"
+    },
+    {
+      "icone": "✗",
+      "texto": "Gap de R$ 18,4k sem origem rastreada"
+    },
+    {
+      "icone": "⚠",
+      "texto": "Risco de erro de digitacao no Omie"
+    },
+    {
+      "icone": "✗",
+      "texto": "Sem trilha de auditoria"
+    }
+  ],
+  "antes_metricas": [
+    {
+      "rotulo": "Tempo / fechamento",
+      "valor": 6,
+      "max": 6,
+      "sufixo": "h"
+    },
+    {
+      "rotulo": "Lancam. manuais",
+      "valor": 420,
+      "max": 420,
+      "sufixo": ""
+    }
+  ],
+  "transformacao": "agente concilia e rastreia o gap sozinho",
+  "depois": [
+    {
+      "icone": "✓",
+      "texto": "Match automatico Stays x Omie x extrato"
+    },
+    {
+      "icone": "✓",
+      "texto": "Gap rastreado ate o lancamento de origem"
+    },
+    {
+      "icone": "✓",
+      "texto": "Lancamentos via API com idempotencia"
+    },
+    {
+      "icone": "◆",
+      "texto": "Trilha de auditoria por categoria"
+    }
+  ],
+  "depois_metricas": [
+    {
+      "rotulo": "Tempo / fechamento",
+      "valor": 1,
+      "max": 6,
+      "sufixo": "h"
+    },
+    {
+      "rotulo": "Lancam. manuais",
+      "valor": 12,
+      "max": 420,
+      "sufixo": ""
+    }
+  ],
+  "ganho": "5h economizadas por fechamento e gap zerado no mesmo dia",
+  "ganho_chip": "-83% TEMPO"
+}

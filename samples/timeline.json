@@ -1,0 +1,37 @@
+{
+  "mode": "timeline",
+  "title": "Conciliacao do DRE de maio e automacao de lancamentos no Omie",
+  "date": "DD/MM/AAAA",
+  "events": [
+    {
+      "when": "09:12",
+      "what": "Abri o Controle Despesas 2026 e o espelho do DRE",
+      "status": "done",
+      "note": "Baixei via gws as abas helper e realizado."
+    },
+    {
+      "when": "09:48",
+      "what": "Rastreei gap de R$ 18,4k no grupo Despesas Operacionais",
+      "status": "warn",
+      "note": "Diferenca entre Stays e Omie; suspeita de estorno com 2 dias de lag."
+    },
+    {
+      "when": "10:30",
+      "what": "Confirmei origem: 3 estornos do Stays nao baixados",
+      "status": "done"
+    },
+    {
+      "when": "11:05",
+      "what": "Gerando lancamentos no Omie via IA (idempotente)",
+      "status": "active",
+      "note": "127 titulos na fila; chave de idempotencia por hash linha+competencia."
+    },
+    {
+      "when": "11:40",
+      "what": "Validacao final da aba helper",
+      "status": "info",
+      "note": "Aguardando rodar o validador helper-fpanda."
+    }
+  ],
+  "outcome": "DRE concilia; falta so validar o helper"
+}
